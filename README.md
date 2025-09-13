@@ -1,4 +1,4 @@
-AlumniConnect 🎓
+#AlumniConnect 🎓
 
 AlumniConnect is a web application designed to strengthen the bond between alumni and the institution. It provides features for alumni networking, mentorship, donations, and event management, while ensuring secure access with encrypted passwords.
 
